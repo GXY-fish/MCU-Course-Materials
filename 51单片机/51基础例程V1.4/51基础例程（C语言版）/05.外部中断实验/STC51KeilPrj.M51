@@ -1,0 +1,120 @@
+BL51 BANKED LINKER/LOCATER V6.22                                                        07/19/2025  15:48:08  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22, INVOKED BY:
+C:\KEIL\C51\BIN\BL51.EXE main.obj TO STC51KeilPrj RAMSIZE (256)
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  main.obj (MAIN)
+  C:\KEIL\C51\LIB\C51S.LIB (?C_STARTUP)
+
+
+LINK MAP OF MODULE:  STC51KeilPrj (MAIN)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            IDATA   0008H     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+            CODE    0003H     0003H     ABSOLUTE     
+                    0006H     000DH                  *** GAP ***
+            CODE    0013H     0003H     ABSOLUTE     
+                    0016H     07EAH                  *** GAP ***
+            CODE    0800H     0010H     UNIT         ?PR?INITINTERRUPT?MAIN
+            CODE    0810H     000CH     UNIT         ?C_C51STARTUP
+            CODE    081CH     0005H     UNIT         ?PR?MAIN?MAIN
+            CODE    0821H     0003H     UNIT         ?PR?EXTERNAL0_HANDLER?MAIN
+            CODE    0824H     0003H     UNIT         ?PR?EXTERNAL1_HANDLER?MAIN
+
+
+
+OVERLAY MAP OF MODULE:   STC51KeilPrj (MAIN)
+
+
+SEGMENT
+  +--> CALLED SEGMENT
+---------------------
+?C_C51STARTUP
+  +--> ?PR?MAIN?MAIN
+
+?PR?MAIN?MAIN
+  +--> ?PR?INITINTERRUPT?MAIN
+
+
+
+SYMBOL TABLE OF MODULE:  STC51KeilPrj (MAIN)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        MAIN
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0090H         PUBLIC        P1
+BL51 BANKED LINKER/LOCATER V6.22                                                      07/19/2025  15:48:08  PAGE 2
+
+
+  D:00A0H         PUBLIC        P2
+  D:00B0H         PUBLIC        P3
+  B:00A8H.7       PUBLIC        EA
+  B:00A0H.4       PUBLIC        LED1
+  B:00A0H.5       PUBLIC        LED2
+  D:00A8H         PUBLIC        IE
+  D:00B8H         PUBLIC        IP
+  C:0821H         PUBLIC        External0_Handler
+  C:0824H         PUBLIC        External1_Handler
+  C:081CH         PUBLIC        main
+  D:0098H         PUBLIC        SCON
+  D:0088H         PUBLIC        TCON
+  B:00A8H.0       PUBLIC        EX0
+  B:0088H.0       PUBLIC        IT0
+  B:00A8H.2       PUBLIC        EX1
+  B:0088H.2       PUBLIC        IT1
+  D:00C8H         PUBLIC        T2CON
+  C:0800H         SYMBOL        InitInterrupt
+  D:00D0H         PUBLIC        PSW
+  -------         PROC          INITINTERRUPT
+  C:0800H         LINE#         57
+  C:0800H         LINE#         58
+  C:0800H         LINE#         59
+  C:0802H         LINE#         60
+  C:0804H         LINE#         62
+  C:0806H         LINE#         63
+  C:0808H         LINE#         64
+  C:080AH         LINE#         66
+  C:080FH         LINE#         67
+  -------         ENDPROC       INITINTERRUPT
+  -------         PROC          MAIN
+  C:081CH         LINE#         78
+  C:081CH         LINE#         79
+  C:081CH         LINE#         80
+  C:081FH         LINE#         81
+  C:081FH         LINE#         82
+  C:081FH         LINE#         84
+  -------         ENDPROC       MAIN
+  -------         PROC          EXTERNAL0_HANDLER
+  C:0821H         LINE#         96
+  C:0821H         LINE#         98
+  C:0823H         LINE#         99
+  -------         ENDPROC       EXTERNAL0_HANDLER
+  -------         PROC          EXTERNAL1_HANDLER
+  C:0824H         LINE#         110
+  C:0824H         LINE#         112
+  C:0826H         LINE#         113
+  -------         ENDPROC       EXTERNAL1_HANDLER
+  -------         ENDMOD        MAIN
+
+******************************************************************************
+* RESTRICTED VERSION WITH 0800H BYTE CODE SIZE LIMIT; USED: 0021H BYTE ( 1%) *
+******************************************************************************
+
+Program Size: data=9.0 xdata=0 code=48
+LINK/LOCATE RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

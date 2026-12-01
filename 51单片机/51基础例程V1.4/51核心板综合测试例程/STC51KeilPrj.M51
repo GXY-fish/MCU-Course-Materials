@@ -1,0 +1,160 @@
+BL51 BANKED LINKER/LOCATER V6.22                                                        03/19/2022  13:53:41  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22, INVOKED BY:
+F:\KEIL\C51\BIN\BL51.EXE main.obj TO STC51KeilPrj
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  main.obj (MAIN)
+  F:\KEIL\C51\LIB\C51S.LIB (?C_STARTUP)
+  F:\KEIL\C51\LIB\C51S.LIB (?C_INIT)
+
+
+LINK MAP OF MODULE:  STC51KeilPrj (MAIN)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            DATA    0008H     000AH     UNIT         ?DT?MAIN
+            IDATA   0012H     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+                    0003H     07FDH                  *** GAP ***
+            CODE    0800H     008CH     UNIT         ?C_C51STARTUP
+            CODE    088CH     0041H     INBLOCK      ?PR?MAIN?MAIN
+            CODE    08CDH     0024H     INBLOCK      ?PR?_DELAYNMS?MAIN
+            CODE    08F1H     000DH     UNIT         ?C_INITSEG
+
+
+
+OVERLAY MAP OF MODULE:   STC51KeilPrj (MAIN)
+
+
+SEGMENT
+  +--> CALLED SEGMENT
+---------------------
+?C_C51STARTUP
+  +--> ?PR?MAIN?MAIN
+  +--> ?C_INITSEG
+
+?PR?MAIN?MAIN
+  +--> ?PR?_DELAYNMS?MAIN
+
+
+
+SYMBOL TABLE OF MODULE:  STC51KeilPrj (MAIN)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        MAIN
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0080H         PUBLIC        P0
+  D:0090H         PUBLIC        P1
+BL51 BANKED LINKER/LOCATER V6.22                                                      03/19/2022  13:53:41  PAGE 2
+
+
+  D:00A0H         PUBLIC        P2
+  D:00B0H         PUBLIC        P3
+  B:00A0H.4       PUBLIC        LED1
+  D:0008H         SYMBOL        s_arrNumber
+  B:00A0H.5       PUBLIC        LED2
+  B:00A0H.6       PUBLIC        LED3
+  B:00A0H.7       PUBLIC        LED4
+  D:00A8H         PUBLIC        IE
+  D:00B8H         PUBLIC        IP
+  B:00B0H.2       PUBLIC        KEY1
+  B:00B0H.3       PUBLIC        KEY2
+  B:00B0H.4       PUBLIC        KEY3
+  C:08D1H         SYMBOL        _DelayNms
+  C:088CH         PUBLIC        main
+  D:0098H         PUBLIC        SCON
+  D:0088H         PUBLIC        TCON
+  B:00A0H.0       PUBLIC        SegmentG1
+  B:00A0H.1       PUBLIC        SegmentG2
+  B:00A0H.2       PUBLIC        SegmentG3
+  B:00A0H.3       PUBLIC        SegmentG4
+  D:00C8H         PUBLIC        T2CON
+  D:00D0H         PUBLIC        PSW
+  B:0090H.0       PUBLIC        Beep
+  C:08CDH         SYMBOL        L?0026
+  -------         PROC          L?0025
+  -------         ENDPROC       L?0025
+  C:08CDH         SYMBOL        L?0026
+  -------         PROC          _DELAYNMS
+  D:0006H         SYMBOL        nms
+  -------         DO            
+  D:0004H         SYMBOL        i
+  D:0002H         SYMBOL        j
+  -------         ENDDO         
+  C:08D1H         LINE#         64
+  C:08D1H         LINE#         65
+  C:08D1H         LINE#         67
+  C:08DBH         LINE#         68
+  C:08DBH         LINE#         69
+  C:08E9H         LINE#         70
+  C:08F0H         LINE#         71
+  -------         ENDPROC       _DELAYNMS
+  -------         PROC          MAIN
+  C:088CH         LINE#         81
+  C:088CH         LINE#         82
+  C:088CH         LINE#         83
+  C:088EH         LINE#         84
+  C:0890H         LINE#         85
+  C:0892H         LINE#         86
+  C:0894H         LINE#         87
+  C:0897H         LINE#         88
+  C:0899H         LINE#         89
+  C:089BH         LINE#         90
+  C:089DH         LINE#         91
+  C:089FH         LINE#         92
+  C:08A1H         LINE#         93
+  C:08A1H         LINE#         94
+  C:08A1H         LINE#         95
+BL51 BANKED LINKER/LOCATER V6.22                                                      03/19/2022  13:53:41  PAGE 3
+
+
+  C:08A4H         LINE#         96
+  C:08A4H         LINE#         97
+  C:08A7H         LINE#         98
+  C:08AAH         LINE#         99
+  C:08AAH         LINE#         100
+  C:08ADH         LINE#         101
+  C:08AFH         LINE#         102
+  C:08AFH         LINE#         103
+  C:08AFH         LINE#         104
+  C:08B2H         LINE#         105
+  C:08B2H         LINE#         106
+  C:08B5H         LINE#         107
+  C:08B8H         LINE#         108
+  C:08B8H         LINE#         109
+  C:08BBH         LINE#         110
+  C:08BDH         LINE#         111
+  C:08BDH         LINE#         112
+  C:08BDH         LINE#         113
+  C:08C0H         LINE#         114
+  C:08C0H         LINE#         115
+  C:08C3H         LINE#         116
+  C:08C6H         LINE#         117
+  C:08C6H         LINE#         118
+  C:08C9H         LINE#         119
+  C:08CBH         LINE#         120
+  C:08CBH         LINE#         121
+  C:08CBH         LINE#         122
+  -------         ENDPROC       MAIN
+  -------         ENDMOD        MAIN
+
+******************************************************************************
+* RESTRICTED VERSION WITH 0800H BYTE CODE SIZE LIMIT; USED: 0071H BYTE ( 5%) *
+******************************************************************************
+
+Program Size: data=19.0 xdata=0 code=257
+LINK/LOCATE RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

@@ -1,0 +1,197 @@
+BL51 BANKED LINKER/LOCATER V6.22                                                        04/02/2026  19:45:46  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22, INVOKED BY:
+C:\KEIL_V5\C51\BIN\BL51.EXE main.obj TO STC51KeilPrj RAMSIZE (256)
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  main.obj (MAIN)
+  C:\KEIL_V5\C51\LIB\C51S.LIB (?C_STARTUP)
+  C:\KEIL_V5\C51\LIB\C51S.LIB (?C?UIDIV)
+  C:\KEIL_V5\C51\LIB\C51S.LIB (?C_INIT)
+
+
+LINK MAP OF MODULE:  STC51KeilPrj (MAIN)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            DATA    0008H     000EH     UNIT         ?DT?MAIN
+            DATA    0016H     0003H     UNIT         _DATA_GROUP_
+            IDATA   0019H     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+                    0003H     0008H                  *** GAP ***
+            CODE    000BH     0003H     ABSOLUTE     
+                    000EH     07F2H                  *** GAP ***
+            CODE    0800H     008CH     UNIT         ?C_C51STARTUP
+            CODE    088CH     0086H     UNIT         ?PR?_DISPLAYNUM?MAIN
+            CODE    0912H     0055H     UNIT         ?C?LIB_CODE
+            CODE    0967H     0043H     UNIT         ?PR?TIMER0_HANDLER?MAIN
+            CODE    09AAH     0020H     UNIT         ?PR?_DELAYNMS?MAIN
+            CODE    09CAH     0018H     UNIT         ?PR?MAIN?MAIN
+            CODE    09E2H     0015H     UNIT         ?C_INITSEG
+
+
+
+OVERLAY MAP OF MODULE:   STC51KeilPrj (MAIN)
+
+
+SEGMENT                           DATA_GROUP 
+  +--> CALLED SEGMENT           START    LENGTH
+-----------------------------------------------
+?C_C51STARTUP                   -----    -----
+  +--> ?PR?MAIN?MAIN
+  +--> ?C_INITSEG
+
+?PR?MAIN?MAIN                   -----    -----
+  +--> ?PR?_DISPLAYNUM?MAIN
+
+?PR?_DISPLAYNUM?MAIN            0016H    0003H
+  +--> ?PR?_DELAYNMS?MAIN
+
+
+BL51 BANKED LINKER/LOCATER V6.22                                                      04/02/2026  19:45:46  PAGE 2
+
+
+
+SYMBOL TABLE OF MODULE:  STC51KeilPrj (MAIN)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        MAIN
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0080H         PUBLIC        P0
+  D:0090H         PUBLIC        P1
+  D:00A0H         PUBLIC        P2
+  D:00B0H         PUBLIC        P3
+  D:000AH         PUBLIC        counter
+  B:00A8H.7       PUBLIC        EA
+  B:00A0H.4       PUBLIC        LED1
+  C:088CH         PUBLIC        _DisplayNum
+  D:00A8H         PUBLIC        IE
+  D:00B8H         PUBLIC        IP
+  C:09AAH         SYMBOL        _DelayNms
+  C:09CAH         PUBLIC        main
+  D:000CH         PUBLIC        arrNumber
+  D:0098H         PUBLIC        SCON
+  D:0089H         PUBLIC        TMOD
+  D:0088H         PUBLIC        TCON
+  B:00A8H.1       PUBLIC        ET0
+  D:008CH         PUBLIC        TH0
+  B:00A0H.3       PUBLIC        SegmentG1
+  D:008AH         PUBLIC        TL0
+  B:00A0H.2       PUBLIC        SegmentG2
+  B:00A0H.1       PUBLIC        SegmentG3
+  B:00A0H.0       PUBLIC        SegmentG4
+  B:0088H.4       PUBLIC        TR0
+  C:0967H         PUBLIC        Timer0_Handler
+  D:00C8H         PUBLIC        T2CON
+  D:00D0H         PUBLIC        PSW
+  -------         PROC          _DELAYNMS
+  D:0006H         SYMBOL        nms
+  -------         DO            
+  D:0004H         SYMBOL        i
+  D:0002H         SYMBOL        j
+  -------         ENDDO         
+  C:09AAH         LINE#         30
+  C:09AAH         LINE#         31
+  C:09AAH         LINE#         33
+  C:09B4H         LINE#         34
+  C:09B4H         LINE#         35
+  C:09C2H         LINE#         36
+  C:09C9H         LINE#         37
+  -------         ENDPROC       _DELAYNMS
+  -------         PROC          TIMER0_HANDLER
+  -------         DO            
+  D:0008H         SYMBOL        msCounter
+  -------         ENDDO         
+  C:0967H         LINE#         42
+  C:096BH         LINE#         47
+  C:096EH         LINE#         48
+  C:0971H         LINE#         51
+BL51 BANKED LINKER/LOCATER V6.22                                                      04/02/2026  19:45:46  PAGE 3
+
+
+  C:0979H         LINE#         52
+  C:0982H         LINE#         53
+  C:0982H         LINE#         54
+  C:0988H         LINE#         55
+  C:0990H         LINE#         56
+  C:099FH         LINE#         57
+  C:09A1H         LINE#         58
+  C:09A3H         LINE#         60
+  C:09A3H         LINE#         61
+  C:09A5H         LINE#         62
+  C:09A5H         LINE#         63
+  -------         ENDPROC       TIMER0_HANDLER
+  -------         PROC          _DISPLAYNUM
+  D:0002H         SYMBOL        num
+  -------         DO            
+  D:0016H         SYMBOL        d1
+  D:0017H         SYMBOL        d2
+  D:0018H         SYMBOL        d3
+  D:0001H         SYMBOL        d4
+  -------         ENDDO         
+  C:088CH         LINE#         68
+  C:0890H         LINE#         69
+  C:0890H         LINE#         72
+  C:0899H         LINE#         73
+  C:08ADH         LINE#         74
+  C:08C1H         LINE#         75
+  C:08CEH         LINE#         78
+  C:08D6H         LINE#         79
+  C:08D8H         LINE#         80
+  C:08DFH         LINE#         81
+  C:08E1H         LINE#         83
+  C:08E9H         LINE#         84
+  C:08EBH         LINE#         85
+  C:08EEH         LINE#         86
+  C:08F0H         LINE#         88
+  C:08F8H         LINE#         89
+  C:08FAH         LINE#         90
+  C:08FDH         LINE#         91
+  C:08FFH         LINE#         93
+  C:0908H         LINE#         94
+  C:090AH         LINE#         95
+  C:090FH         LINE#         96
+  C:0911H         LINE#         97
+  -------         ENDPROC       _DISPLAYNUM
+  -------         PROC          MAIN
+  C:09CAH         LINE#         102
+  C:09CAH         LINE#         103
+  C:09CAH         LINE#         105
+  C:09CDH         LINE#         108
+  C:09D0H         LINE#         109
+  C:09D3H         LINE#         112
+  C:09D5H         LINE#         115
+  C:09D7H         LINE#         116
+  C:09D9H         LINE#         118
+  C:09D9H         LINE#         119
+  C:09D9H         LINE#         120
+  C:09E0H         LINE#         121
+BL51 BANKED LINKER/LOCATER V6.22                                                      04/02/2026  19:45:46  PAGE 4
+
+
+  -------         ENDPROC       MAIN
+  -------         ENDMOD        MAIN
+
+  -------         MODULE        ?C?UIDIV
+  C:0912H         PUBLIC        ?C?UIDIV
+  -------         ENDMOD        ?C?UIDIV
+
+******************************************************************************
+* RESTRICTED VERSION WITH 0800H BYTE CODE SIZE LIMIT; USED: 0118H BYTE (13%) *
+******************************************************************************
+
+Program Size: data=26.0 xdata=0 code=509
+LINK/LOCATE RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)
