@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="基于指针的日期转换/基于指针的日期转换.vcxproj" />
+</Solution>

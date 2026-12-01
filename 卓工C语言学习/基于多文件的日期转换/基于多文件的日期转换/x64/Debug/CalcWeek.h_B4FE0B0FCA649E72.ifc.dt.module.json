@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\CalcWeek.obj",
+            "outputs": [
+                "x64\\Debug\\CalcWeek.h_B4FE0B0FCA649E72.ifc.dt.module.json",
+                "x64\\Debug\\CalcWeek.h_B4FE0B0FCA649E72.ifc.dt.d.json",
+                "x64\\Debug\\CalcWeek.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\coxfi\\source\\repos\\基于多文件的日期转换\\基于多文件的日期转换\\CalcWeek.h",
+                    "source-path": "c:\\users\\coxfi\\source\\repos\\基于多文件的日期转换\\基于多文件的日期转换\\calcweek.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

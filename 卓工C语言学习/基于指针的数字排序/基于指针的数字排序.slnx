@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="基于指针的数字排序/基于指针的数字排序.vcxproj" />
+</Solution>

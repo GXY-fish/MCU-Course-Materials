@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Week.obj",
+            "outputs": [
+                "x64\\Debug\\Week.h_A720DF54A193669F.ifc.dt.module.json",
+                "x64\\Debug\\Week.h_A720DF54A193669F.ifc.dt.d.json",
+                "x64\\Debug\\Week.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\coxfi\\source\\repos\\基于多文件的日期转换\\基于多文件的日期转换\\Week.h",
+                    "source-path": "c:\\users\\coxfi\\source\\repos\\基于多文件的日期转换\\基于多文件的日期转换\\week.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

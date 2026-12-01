@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\CalcDay.obj",
+            "outputs": [
+                "x64\\Debug\\CalcDay.h_81500465DB6571A4.ifc.dt.module.json",
+                "x64\\Debug\\CalcDay.h_81500465DB6571A4.ifc.dt.d.json",
+                "x64\\Debug\\CalcDay.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\coxfi\\source\\repos\\基于多文件的日期转换\\基于多文件的日期转换\\CalcDay.h",
+                    "source-path": "c:\\users\\coxfi\\source\\repos\\基于多文件的日期转换\\基于多文件的日期转换\\calcday.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

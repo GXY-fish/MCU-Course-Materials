@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\CalcWeek.h.obj",
+            "outputs": [
+                "C:\\Users\\coxfi\\source\\repos\\卓工C语言学习\\基于多文件的日期转换\\基于多文件的日期转换\\x64\\Debug\\vc145.pdb",
+                "x64\\Debug\\",
+                "C:\\Users\\coxfi\\source\\repos\\卓工C语言学习\\基于多文件的日期转换\\基于多文件的日期转换\\x64\\Debug\\CalcWeek.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "CalcWeek.h",
+                    "source-path": "c:\\users\\coxfi\\source\\repos\\卓工c语言学习\\基于多文件的日期转换\\基于多文件的日期转换\\calcweek.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

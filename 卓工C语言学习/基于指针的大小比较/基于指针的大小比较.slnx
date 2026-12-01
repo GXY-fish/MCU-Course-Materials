@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="基于指针的大小比较/基于指针的大小比较.vcxproj" />
+</Solution>
